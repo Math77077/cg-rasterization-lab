@@ -38,17 +38,35 @@ Developed for the Computer Graphics course (DCC703) at UFRR. The four course ass
 
 ## Build
 
-Requires CMake ≥ 3.14, a C++17 compiler and Git. raylib 5.0 is downloaded automatically via `FetchContent`.
+Developed and tested on **Linux (Pop!_OS, Ubuntu-based)**. Requires CMake ≥ 3.14, a C++17 compiler and Git. raylib 5.0 is downloaded and compiled automatically via `FetchContent`, so you only need its system dependencies.
+
+### Linux (Debian / Ubuntu / Pop!_OS)
+
+```bash
+sudo apt update
+sudo apt install build-essential git cmake \
+    libasound2-dev libx11-dev libxrandr-dev libxi-dev \
+    libgl1-mesa-dev libglu1-mesa-dev libxcursor-dev libxinerama-dev \
+    libwayland-dev libxkbcommon-dev
+```
+
+Other distributions: see the [raylib wiki](https://github.com/raysan5/raylib/wiki/Working-on-GNU-Linux) for the equivalent packages.
+
+### Build and run
 
 ```bash
 git clone https://github.com/Math77077/cg-rasterization-lab
-cd raster-lab
+cd cg-rasterization-lab
 cmake -S . -B build
 cmake --build build
-./build/rasterizador        # build\Debug\rasterizador.exe on Windows/MSVC
+./build/rasterizador
 ```
 
-On Linux you may need the raylib system dependencies (X11/OpenGL dev packages); see the [raylib wiki](https://github.com/raysan5/raylib/wiki/Working-on-GNU-Linux).
+The first configure step takes a while because it downloads and builds raylib.
+
+### Windows / macOS
+
+Not tested. In principle the same CMake commands should work with a C++17 toolchain (on Windows/MSVC the executable ends up in `build\Debug\rasterizador.exe`). Reports are welcome.
 
 > The window is 1920×1080. Run it on a Full HD display or adjust `SCREEN_WIDTH` / `SCREEN_HEIGHT` in `include/core.h`.
 
