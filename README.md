@@ -2,7 +2,7 @@
 
 An interactive, grid-based playground for classic **2D computer graphics algorithms**, built with C++17 and [raylib](https://www.raylib.com/). Each algorithm draws on a *virtual pixel grid* (20×20 px cells), so you can step through it pixel by pixel and compare it against its alternatives.
 
-Developed for the Computer Graphics course (DCC703) at UFRR. The four course assignments live in one program:
+Developed for the Computer Graphics course (DCC703) at UFRR. The four course assignments, plus a clipping extra, live in one program:
 
 | # | Topic | Algorithms |
 |---|-------|------------|
@@ -41,7 +41,7 @@ Developed for the Computer Graphics course (DCC703) at UFRR. The four course ass
 Requires CMake ≥ 3.14, a C++17 compiler and Git. raylib 5.0 is downloaded automatically via `FetchContent`.
 
 ```bash
-git clone https://github.com/<your-user>/raster-lab.git
+git clone https://github.com/Math77077/cg-rasterization-lab
 cd raster-lab
 cmake -S . -B build
 cmake --build build
@@ -68,8 +68,20 @@ src/
 ├── render.cpp      virtual pixel drawing
 ├── export.cpp      PNG exporters
 └── benchmark.cpp   timing / comparison reports
-docs/               reports and screenshots
+docs/reports/       technical reports (PDF)
 ```
+
+## Reports
+
+Technical-comparative reports written for the course (in Portuguese):
+
+| # | Topic | Report |
+|---|-------|--------|
+| 1 | Line rasterization | [01-line-rasterization.pdf](docs/reports/01-line-rasterization.pdf) |
+| 2 | Circle rasterization | [02-circle-rasterization.pdf](docs/reports/02-circle-rasterization.pdf) |
+| 3 | Polygon fill | [03-polygon-fill.pdf](docs/reports/03-polygon-fill.pdf) |
+| 4 | Bézier curves | [04-bezier-curves.pdf](docs/reports/04-bezier-curves.pdf) |
+| 5 | Sutherland-Hodgman clipping | [05-sutherland-hodgman-clipping.pdf](docs/reports/05-sutherland-hodgman-clipping.pdf) |
 
 ## Notes
 
