@@ -1,1 +1,7 @@
-/build
+build/
+cmake-build-*/
+.vscode/
+.idea/
+*.o
+*.exe
+/*.png
